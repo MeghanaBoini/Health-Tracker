@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Prediction</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Include Chart.js -->
+</head>
+<body>
+    <header>
+        <h1>Health Tracker</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="health-details.html">Health Details</a></li>
+                <li><a href="health-prediction.html">View Data</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2 style="text-align: center; ">Health Prediction</h2>
+
+        <!-- View Report Section -->
+         <div style="display: flex; justify-content: space-around; align-items: flex-start; gap: 20px;">
+            <section id="view-report" class="card" style="margin-bottom: 20px;">
+                <h2 style="color: rgb(62, 62, 175);">View Report</h2>
+                <button class="btn" onclick="viewDailyReport()">View Daily Report</button>
+                <button class="btn" onclick="viewWeeklyReport()">View Weekly Report</button>
+                <div id="report-output"></div>
+                <div id="graph-output"></div>
+            </section>
+    
+    
+            <section>
+               
+                <div style="flex: 1;">
+                    <h2 style="color: brown;">Your Health Performance</h2>
+                    <canvas id="healthChart" width="300" height="300"></canvas>
+                </div>
+    
+                
+            </section>
+
+            <section>
+                <!-- Actual Values -->
+                <div style="flex: 1;">
+                    <h2 style="color: rgb(205, 8, 244)">Actual Values:</h2>
+                    <div style="flex: 1; font-family: Arial, sans-serif;">
+                       
+                        <ul style="list-style: none; padding: 0;">
+                            <h3 style="color: blue">For Men:</h3>
+                            <li><strong>Water Intake:</strong> 3.7 Liters</li>
+                            <li><strong>Calories Consumed:</strong> 2500 Calories/day</li>
+                            <li><strong>Calories Burned:</strong> 2500 Calories/day</li>
+                    
+                            <h3 style="color: red; margin-top: 15px;">For Women:</h3>
+                            <li ><strong>Water Intake:</strong> 2.7 Liters</li>
+                            <li ><strong>Calories Consumed:</strong> 2000 Calories/day</li>
+                            <li><strong>Calories Burned:</strong> 2000 Calories/day</li>
+                    
+                            <h3 style="color: green; margin-top: 15px;">For Both:</h3>
+                            <li ><strong>Steps Taken:</strong> 10,000 Steps/day</li>
+                            <li><strong>Sleep:</strong> 8 Hours</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </section>
+            
+    
+         </div>
+        
+    </main>
+    <footer>
+        <p>&copy; 2024 Health Tracker. All Rights Reserved.</p>
+    </footer>
+    <script src="health-prediction.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
